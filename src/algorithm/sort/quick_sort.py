@@ -21,4 +21,4 @@ def quick_sort(arr):
         helper(smallestIndx + 1, end)
 
     helper(0, len(arr) - 1)
-    return arr
+    return arr                                                                             
